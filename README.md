@@ -39,9 +39,9 @@ The project uses historical stock data to calculate returns and risk, then compa
 ## Project structure
 
 ```text
-Monte-Carlo-Portfolio-Simulator/
+Monte-Carlo-Portfolio-Risk-and-VaR-Analysis/
 ├── notebooks/
-│   └── portfolio_simulation.ipynb
+│   └── Monte_Carlo_for_Stock_Portfolio.ipynb
 ├── README.md
 ├── requirements.txt
 └── .gitignore
